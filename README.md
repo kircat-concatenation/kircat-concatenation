@@ -3,7 +3,6 @@
 Hello, My Name is Kira 
 
 * I am a tech hobbyist from Southern Arizona 
-* I am currently studying at Arizona State University
 * In my free time, I enjoy tinkering with my Linux Desktop experience, as well as trying out new software projects I find on github.
 
 ## Skills
@@ -28,7 +27,7 @@ Hello, My Name is Kira
 
 ## Operating System of Choice
 
-I am currently running Fedora 44 on all my systems. 
+I am currently running Fedora 45 on all my systems. 
 
 ## Current Favorite Inspirational Quote 
 “Our feelings are our most genuine paths to knowledge.” 
